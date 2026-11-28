@@ -42,7 +42,7 @@ else:
     except TypeError:
         print('测试成功!')
         '''
-
+'''
 def x(n,*args):
     d=n
     for b in args:
@@ -56,12 +56,91 @@ def y(a):
     else:
         print("ji")
 
+def u(r):
+    m=3.14*r**2
+    return m
 
-n=int(input())
+r=int(input())
 #m=int(input())
 
+print(u(r))
+'''
+
+'''
+def b(xm,cs="jc",nl=18):
+    print(xm,cs,nl)
+
+b('xw')
+
+print(b)
+'''
+'''
+import random
+import math
+
+def s():
+   n=random.randint(1,100)
+   return n
+
+def p(n):
+   return math.sqrt(n)
+
+n=s()
+print(n)
+print(p(n))
+'''
+'''
+def jia(n,*args):
+    d=n
+    for b in args:
+      d+=b
+    return d
+def jian(n,*args):
+    d=n
+    for b in args:
+      d-=b
+    return d
+def chen(n,*args):
+    d=n
+    for b in args:
+      d*=b
+    return d
+def chu(n,*args):
+    d=n
+    for b in args:
+      d/=b
+    return d
+
+print("选功能:1jia,2jian,3chen,4chu")
+while True:
+    g=int(input())
+
+    match g:
+     case 1:
+      print("输入俩数字")
+      a=int(input())
+      b=int(input())
+      print(jia(a,b))
+     case 2:
+        print("输入俩数字")
+        a=int(input())
+        b=int(input())
+        print(jian(a,b))
+     case 3:
+        print("输入俩数字")
+        a=int(input())
+        b=int(input())
+        print(chen(a,b))
+     case 4:
+        print("输入俩数字")
+        a=int(input())
+        b=int(input())
+        print(chu(a,b))  
+     case 5:
+         print("tuichu") 
+         break
+     
+ '''
+   
 
 
-
-
-y(n)

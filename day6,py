@@ -1,0 +1,7 @@
+import math
+def q(a,b,c):
+     a=input()
+     b=input()
+     c=input()
+
+     
